@@ -73,7 +73,7 @@ export default function ExperienceSection({ initialExperiences }: ExperienceSect
                         whileInView={{ opacity: 1, x: 0 }}
                         viewport={{ once: true, amount: 0.2 }}
                         transition={{ duration: 0.6, delay: index * 0.1 }}
-                        className="w-full bg-surface/90 backdrop-blur-xl border border-borderSubtle hover:border-brandAccent/60 rounded-3xl p-6 sm:p-8 shadow-2xl transition-all duration-300 relative group text-left"
+                        className="w-full bg-surface/90 backdrop-blur-xl border border-borderSubtle hover:border-brandAccent/60 rounded-3xl p-6 sm:p-8 shadow-2xl transition-[background-color,border-color,color,box-shadow,transform,opacity] duration-300 relative group text-left"
                       >
                         {/* Header */}
                         <div className="border-b border-borderSubtle/60 pb-4 mb-4">
@@ -141,7 +141,7 @@ export default function ExperienceSection({ initialExperiences }: ExperienceSect
                         whileInView={{ opacity: 1, x: 0 }}
                         viewport={{ once: true, amount: 0.2 }}
                         transition={{ duration: 0.6, delay: index * 0.1 }}
-                        className="w-full bg-surface/90 backdrop-blur-xl border border-borderSubtle hover:border-brandAccent/60 rounded-3xl p-6 sm:p-8 shadow-2xl transition-all duration-300 relative group text-left"
+                        className="w-full bg-surface/90 backdrop-blur-xl border border-borderSubtle hover:border-brandAccent/60 rounded-3xl p-6 sm:p-8 shadow-2xl transition-[background-color,border-color,color,box-shadow,transform,opacity] duration-300 relative group text-left"
                       >
                         {/* Header */}
                         <div className="border-b border-borderSubtle/60 pb-4 mb-4">
@@ -210,7 +210,7 @@ export default function ExperienceSection({ initialExperiences }: ExperienceSect
         >
           <Link
             href="/experience"
-            className="inline-flex items-center gap-3 px-8 py-4 rounded-full bg-gradient-to-r from-blue-600 via-brandAccent to-cyan-500 hover:from-blue-500 hover:to-cyan-400 text-white font-extrabold text-sm sm:text-base tracking-wide shadow-xl shadow-brandAccent/25 hover:shadow-brandAccent/40 hover:scale-105 active:scale-95 transition-all duration-300 border border-cyan-300/40 group"
+            className="inline-flex items-center gap-3 px-8 py-4 rounded-full bg-gradient-to-r from-blue-600 via-brandAccent to-cyan-500 hover:from-blue-500 hover:to-cyan-400 text-white font-extrabold text-sm sm:text-base tracking-wide shadow-xl shadow-brandAccent/25 hover:shadow-brandAccent/40 hover:scale-105 active:scale-95 transition-[background-color,border-color,color,box-shadow,transform,opacity] duration-300 border border-cyan-300/40 group"
           >
             <RiBriefcase4Line className="text-xl group-hover:rotate-12 transition-transform" />
             <span>VIEW FULL EXPERIENCE & CAREER TIMELINE</span>

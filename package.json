@@ -29,7 +29,6 @@
     "@radix-ui/react-tabs": "^1.1.21",
     "@tailwindcss/postcss": "^4.1.5",
     "@vercel/blob": "^2.8.0",
-    "aos": "^2.3.4",
     "better-auth": "^1.1.21",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
@@ -46,10 +45,8 @@
     "react-icons": "^5.5.0",
     "react-intersection-observer": "^9.16.0",
     "react-player": "^2.16.0",
-    "react-responsive": "^10.0.1",
     "react-toastify": "^11.0.5",
     "resend": "^4.5.1",
-    "styled-components": "^6.1.18",
     "swiper": "^14.1.0",
     "tailwind-merge": "^3.6.0"
   },

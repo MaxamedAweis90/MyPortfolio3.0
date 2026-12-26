@@ -130,7 +130,7 @@ const Services = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.15 }}
               transition={{ duration: 0.5, delay: index * 0.12 }}
-              className={`bg-surface/90 backdrop-blur-md border border-borderSubtle ${service.borderColor} rounded-3xl p-7 sm:p-8 flex flex-col justify-between shadow-2xl relative group transition-all duration-300 hover:-translate-y-2 cursor-pointer overflow-hidden`}
+              className={`bg-surface/90 backdrop-blur-md border border-borderSubtle ${service.borderColor} rounded-3xl p-7 sm:p-8 flex flex-col justify-between shadow-2xl relative group transition-[background-color,border-color,color,box-shadow,transform,opacity] duration-300 hover:-translate-y-2 cursor-pointer overflow-hidden`}
               onClick={() => handleCardClick(service)}
             >
               {/* Subtle card hover background gradient glow */}
@@ -193,7 +193,7 @@ const Services = () => {
               {/* Card Footer CTA Button */}
               <div className="relative z-10 pt-6 mt-6 border-t border-borderSubtle/50 flex items-center justify-between text-brandAccent font-extrabold text-sm group-hover:text-brandAccent/80 transition-colors">
                 <span>Request Project</span>
-                <span className="p-2 rounded-full bg-mainBg border border-borderSubtle group-hover:bg-brandAccent group-hover:border-brandAccent transition-all duration-300 group-hover:translate-x-1">
+                <span className="p-2 rounded-full bg-mainBg border border-borderSubtle group-hover:bg-brandAccent group-hover:border-brandAccent transition-[background-color,border-color,color,box-shadow,transform,opacity] duration-300 group-hover:translate-x-1">
                   <RiArrowRightLine className="text-base" />
                 </span>
               </div>

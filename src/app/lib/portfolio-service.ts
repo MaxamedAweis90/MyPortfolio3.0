@@ -1,3 +1,4 @@
+import { unstable_cache } from "next/cache";
 import { connectToDatabase } from "@/ugaas/lib/db";
 import { Project as ProjectModel } from "@/ugaas/models/Project";
 import { ProjectCategory as ProjectCategoryModel } from "@/ugaas/models/ProjectCategory";
@@ -204,3 +205,26 @@ export async function getPublicProjectCategories(): Promise<string[]> {
 
   return ["Web", "Mobile", "Design"];
 }
+
+/**
+ * Cached public reads for server-rendered pages.
+ * Cuts a MongoDB roundtrip per visitor down to a 60-second cache hit;
+ * admin mutations can call revalidateTag("public-projects") for instant updates.
+ */
+export const getCachedPublicProjects = unstable_cache(
+  () => getPublicProjects(),
+  ["public-projects"],
+  { revalidate: 60, tags: ["public-projects"] },
+);
+
+export const getCachedPublicProjectBySlug = unstable_cache(
+  (slug: string) => getPublicProjectBySlug(slug),
+  ["public-project-by-slug"],
+  { revalidate: 60, tags: ["public-projects"] },
+);
+
+export const getCachedPublicExperiences = unstable_cache(
+  () => getPublicExperiences(),
+  ["public-experiences"],
+  { revalidate: 60, tags: ["public-experiences"] },
+);

@@ -213,7 +213,7 @@ const Hero = () => {
                     router.push("/#work");
                   }
                 }}
-                className="flex-1 w-1/2 lg:w-auto inline-flex items-center justify-center gap-2 px-3.5 sm:px-6 py-2.5 sm:py-3 rounded-full bg-gradient-to-r from-brandAccent to-secondaryAccent text-white font-extrabold text-xs sm:text-base hover:shadow-brandAccent/30 transition-all duration-300 shadow-lg shadow-brandAccent/20 hover:scale-105 border border-brandAccent/40 whitespace-nowrap"
+                className="flex-1 w-1/2 lg:w-auto inline-flex items-center justify-center gap-2 px-3.5 sm:px-6 py-2.5 sm:py-3 rounded-full bg-gradient-to-r from-brandAccent to-secondaryAccent text-white font-extrabold text-xs sm:text-base hover:shadow-brandAccent/30 transition-[background-color,border-color,color,box-shadow,transform,opacity] duration-300 shadow-lg shadow-brandAccent/20 hover:scale-105 border border-brandAccent/40 whitespace-nowrap"
               >
                 <span>View Work</span>
                 <RiEyeLine className="text-base sm:text-lg" />
@@ -226,7 +226,7 @@ const Hero = () => {
               >
                 <button
                   onClick={() => setDropdownOpen((prev) => !prev)}
-                  className="w-full lg:w-auto inline-flex items-center justify-center gap-2 px-3.5 sm:px-6 py-2.5 sm:py-3 rounded-full bg-surface border border-borderSubtle text-primaryText font-extrabold text-xs sm:text-base hover:bg-borderSubtle hover:border-brandAccent transition-all duration-300 shadow-md group whitespace-nowrap"
+                  className="w-full lg:w-auto inline-flex items-center justify-center gap-2 px-3.5 sm:px-6 py-2.5 sm:py-3 rounded-full bg-surface border border-borderSubtle text-primaryText font-extrabold text-xs sm:text-base hover:bg-borderSubtle hover:border-brandAccent transition-[background-color,border-color,color,box-shadow,transform,opacity] duration-300 shadow-md group whitespace-nowrap"
                 >
                   <RiSendPlaneLine className="text-base sm:text-lg text-brandAccent group-hover:scale-110 transition-transform" />
                   <span>Request A Project</span>
@@ -274,10 +274,10 @@ const Hero = () => {
                 href={resumeUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-full flex items-center justify-center gap-3 py-2.5 sm:py-3 rounded-full bg-brandAccent/90 backdrop-blur-md border border-brandAccent/50 text-white font-extrabold text-xs sm:text-sm hover:bg-brandAccent transition-all duration-300 shadow-xl shadow-brandAccent/30 hover:scale-[1.02] group"
+                className="w-full flex items-center justify-center gap-3 py-2.5 sm:py-3 rounded-full bg-brandAccent/90 backdrop-blur-md border border-brandAccent/50 text-white font-extrabold text-xs sm:text-sm hover:bg-brandAccent transition-[background-color,border-color,color,box-shadow,transform,opacity] duration-300 shadow-xl shadow-brandAccent/30 hover:scale-[1.02] group"
               >
                 <span className="tracking-wider">RESUME</span>
-                <span className="w-7 h-7 rounded-full bg-white/20 backdrop-blur-sm border border-white/30 flex items-center justify-center text-white transition-all duration-300 group-hover:bg-white group-hover:text-brandAccent group-hover:rotate-12 shadow-sm">
+                <span className="w-7 h-7 rounded-full bg-white/20 backdrop-blur-sm border border-white/30 flex items-center justify-center text-white transition-[background-color,border-color,color,box-shadow,transform,opacity] duration-300 group-hover:bg-white group-hover:text-brandAccent group-hover:rotate-12 shadow-sm">
                   <FaFileDownload className="text-xs" />
                 </span>
               </a>
@@ -291,10 +291,10 @@ const Hero = () => {
             href={resumeUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-3.5 pl-5 pr-2 py-2 rounded-full bg-brandAccent/90 backdrop-blur-md border border-brandAccent/50 text-white font-extrabold text-xs sm:text-sm hover:bg-brandAccent transition-all duration-300 shadow-xl shadow-brandAccent/30 hover:scale-105 group"
+            className="inline-flex items-center gap-3.5 pl-5 pr-2 py-2 rounded-full bg-brandAccent/90 backdrop-blur-md border border-brandAccent/50 text-white font-extrabold text-xs sm:text-sm hover:bg-brandAccent transition-[background-color,border-color,color,box-shadow,transform,opacity] duration-300 shadow-xl shadow-brandAccent/30 hover:scale-105 group"
           >
             <span className="tracking-wider">RESUME</span>
-            <span className="w-8 h-8 rounded-full bg-white/20 backdrop-blur-sm border border-white/30 flex items-center justify-center text-white transition-all duration-300 group-hover:bg-white group-hover:text-brandAccent group-hover:rotate-12 shadow-sm">
+            <span className="w-8 h-8 rounded-full bg-white/20 backdrop-blur-sm border border-white/30 flex items-center justify-center text-white transition-[background-color,border-color,color,box-shadow,transform,opacity] duration-300 group-hover:bg-white group-hover:text-brandAccent group-hover:rotate-12 shadow-sm">
               <FaFileDownload className="text-xs" />
             </span>
           </a>
@@ -350,15 +350,15 @@ const Hero = () => {
               {/* Circle 1: Next.js */}
               <div className="relative group cursor-pointer">
                 {/* Pulsing Hint Radius Aura */}
-                <div className="absolute inset-0 rounded-full bg-brandAccent/30 scale-100 opacity-0 group-hover:scale-150 group-hover:opacity-100 transition-all duration-500 pointer-events-none" />
+                <div className="absolute inset-0 rounded-full bg-brandAccent/30 scale-100 opacity-0 group-hover:scale-150 group-hover:opacity-100 transition-[background-color,border-color,color,box-shadow,transform,opacity] duration-500 pointer-events-none" />
 
                 {/* Tool Icon Badge */}
-                <div className="relative z-10 w-10 h-10 sm:w-12 sm:h-12 lg:w-14 lg:h-14 rounded-full bg-mainBg border border-borderSubtle flex items-center justify-center text-primaryText shadow-xl transition-all duration-300 group-hover:scale-110 group-hover:border-brandAccent group-hover:shadow-[0_0_20px_rgba(11,130,236,0.5)]">
+                <div className="relative z-10 w-10 h-10 sm:w-12 sm:h-12 lg:w-14 lg:h-14 rounded-full bg-mainBg border border-borderSubtle flex items-center justify-center text-primaryText shadow-xl transition-[background-color,border-color,color,box-shadow,transform,opacity] duration-300 group-hover:scale-110 group-hover:border-brandAccent group-hover:shadow-[0_0_20px_rgba(11,130,236,0.5)]">
                   <SiNextdotjs className="text-xl sm:text-2xl lg:text-3xl text-primaryText" />
                 </div>
 
                 {/* Mobile Responsive Floating Tooltip (hidden on lg) */}
-                <div className="flex lg:hidden absolute bottom-full left-1/2 -translate-x-1/2 mb-3 opacity-0 group-hover:opacity-100 transition-all duration-300 pointer-events-none z-50 flex-col items-center">
+                <div className="flex lg:hidden absolute bottom-full left-1/2 -translate-x-1/2 mb-3 opacity-0 group-hover:opacity-100 transition-[background-color,border-color,color,box-shadow,transform,opacity] duration-300 pointer-events-none z-50 flex-col items-center">
                   <div className="bg-surface/95 backdrop-blur-md border border-borderSubtle text-primaryText p-2.5 rounded-xl shadow-[0_10px_25px_rgba(0,0,0,0.9)] whitespace-nowrap min-w-[140px] text-center space-y-0.5">
                     <div className="flex items-center justify-center gap-1.5 text-brandAccent font-extrabold text-xs">
                       <SiNextdotjs />
@@ -374,7 +374,7 @@ const Hero = () => {
                 </div>
 
                 {/* Desktop 1-to-1 Angled Pointer Line & Far-Right Text Box Tooltip (hidden below lg) */}
-                <div className="hidden lg:flex absolute bottom-1/2 left-1/2 opacity-0 group-hover:opacity-100 transition-all duration-300 pointer-events-none z-50 items-end">
+                <div className="hidden lg:flex absolute bottom-1/2 left-1/2 opacity-0 group-hover:opacity-100 transition-[background-color,border-color,color,box-shadow,transform,opacity] duration-300 pointer-events-none z-50 items-end">
                   <div className="relative left-2 w-64 h-32 flex flex-col justify-end">
                     {/* SVG Diagonal to Horizontal Line Path */}
                     <svg
@@ -410,15 +410,15 @@ const Hero = () => {
               {/* Circle 2: React Native */}
               <div className="relative group cursor-pointer">
                 {/* Pulsing Hint Radius Aura */}
-                <div className="absolute inset-0 rounded-full bg-secondaryAccent/30 scale-100 opacity-0 group-hover:scale-150 group-hover:opacity-100 transition-all duration-500 pointer-events-none" />
+                <div className="absolute inset-0 rounded-full bg-secondaryAccent/30 scale-100 opacity-0 group-hover:scale-150 group-hover:opacity-100 transition-[background-color,border-color,color,box-shadow,transform,opacity] duration-500 pointer-events-none" />
 
                 {/* Tool Icon Badge */}
-                <div className="relative z-10 w-10 h-10 sm:w-12 sm:h-12 lg:w-14 lg:h-14 rounded-full bg-secondaryAccent/15 border border-secondaryAccent/40 flex items-center justify-center text-secondaryAccent shadow-xl transition-all duration-300 group-hover:scale-110 group-hover:bg-secondaryAccent/30 group-hover:border-secondaryAccent group-hover:shadow-[0_0_20px_rgba(59,130,246,0.5)]">
+                <div className="relative z-10 w-10 h-10 sm:w-12 sm:h-12 lg:w-14 lg:h-14 rounded-full bg-secondaryAccent/15 border border-secondaryAccent/40 flex items-center justify-center text-secondaryAccent shadow-xl transition-[background-color,border-color,color,box-shadow,transform,opacity] duration-300 group-hover:scale-110 group-hover:bg-secondaryAccent/30 group-hover:border-secondaryAccent group-hover:shadow-[0_0_20px_rgba(59,130,246,0.5)]">
                   <SiReact className="text-xl sm:text-2xl lg:text-3xl" />
                 </div>
 
                 {/* Mobile Responsive Floating Tooltip (hidden on lg) */}
-                <div className="flex lg:hidden absolute bottom-full left-1/2 -translate-x-1/2 mb-3 opacity-0 group-hover:opacity-100 transition-all duration-300 pointer-events-none z-50 flex-col items-center">
+                <div className="flex lg:hidden absolute bottom-full left-1/2 -translate-x-1/2 mb-3 opacity-0 group-hover:opacity-100 transition-[background-color,border-color,color,box-shadow,transform,opacity] duration-300 pointer-events-none z-50 flex-col items-center">
                   <div className="bg-surface/95 backdrop-blur-md border border-borderSubtle text-primaryText p-2.5 rounded-xl shadow-[0_10px_25px_rgba(0,0,0,0.9)] whitespace-nowrap min-w-[140px] text-center space-y-0.5">
                     <div className="flex items-center justify-center gap-1.5 text-secondaryAccent font-extrabold text-xs">
                       <SiReact />
@@ -434,7 +434,7 @@ const Hero = () => {
                 </div>
 
                 {/* Desktop 1-to-1 Angled Pointer Line & Far-Right Text Box Tooltip (hidden below lg) */}
-                <div className="hidden lg:flex absolute bottom-1/2 left-1/2 opacity-0 group-hover:opacity-100 transition-all duration-300 pointer-events-none z-50 items-end">
+                <div className="hidden lg:flex absolute bottom-1/2 left-1/2 opacity-0 group-hover:opacity-100 transition-[background-color,border-color,color,box-shadow,transform,opacity] duration-300 pointer-events-none z-50 items-end">
                   <div className="relative left-2 w-64 h-32 flex flex-col justify-end">
                     {/* SVG Diagonal to Horizontal Line Path */}
                     <svg
@@ -506,7 +506,7 @@ const Hero = () => {
                   <button
                     key={item.label}
                     onClick={() => handleSelectProjectType(item)}
-                    className="w-full flex items-center gap-3.5 p-3 rounded-2xl text-left bg-mainBg/80 border border-borderSubtle text-primaryText font-bold text-sm hover:bg-brandAccent hover:text-white dark:hover:text-white transition-all duration-200 group"
+                    className="w-full flex items-center gap-3.5 p-3 rounded-2xl text-left bg-mainBg/80 border border-borderSubtle text-primaryText font-bold text-sm hover:bg-brandAccent hover:text-white dark:hover:text-white transition-[background-color,border-color,color,box-shadow,transform,opacity] duration-200 group"
                   >
                     <span className="text-xl p-2 rounded-xl bg-surface border border-borderSubtle group-hover:bg-white/20">
                       {item.icon}

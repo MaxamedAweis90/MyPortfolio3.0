@@ -101,7 +101,7 @@ export const LinkPreview = ({
           rel="noopener noreferrer"
           onMouseMove={handleMouseMove}
           className={cn(
-            "text-primaryText font-semibold hover:text-brandAccent underline decoration-brandAccent/40 underline-offset-4 hover:decoration-brandAccent transition-all cursor-pointer inline-flex items-center",
+            "text-primaryText font-semibold hover:text-brandAccent underline decoration-brandAccent/40 underline-offset-4 hover:decoration-brandAccent transition-[background-color,border-color,color,box-shadow,transform,opacity] cursor-pointer inline-flex items-center",
             className
           )}
         >

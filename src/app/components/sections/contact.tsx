@@ -280,7 +280,7 @@ export default function Contact() {
             className="lg:col-span-5 space-y-3.5"
           >
             {/* Live Status Card */}
-            <div className="p-5 sm:p-6 rounded-3xl bg-surface/90 backdrop-blur-md border border-borderSubtle shadow-xl space-y-3 relative overflow-hidden group hover:border-emerald-500/40 transition-all">
+            <div className="p-5 sm:p-6 rounded-3xl bg-surface/90 backdrop-blur-md border border-borderSubtle shadow-xl space-y-3 relative overflow-hidden group hover:border-emerald-500/40 transition-[background-color,border-color,color,box-shadow,transform,opacity]">
               <div className="flex items-center justify-between">
                 <span className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-emerald-400">
                   <span className="relative flex h-2.5 w-2.5">
@@ -307,7 +307,7 @@ export default function Contact() {
             {/* Quick Contact Links List */}
             <div className="space-y-3">
               {/* Email Card */}
-              <div className="p-4 sm:p-4.5 rounded-2xl bg-surface/85 backdrop-blur-md border border-borderSubtle hover:border-brandAccent/50 transition-all duration-300 flex items-center justify-between group shadow-md">
+              <div className="p-4 sm:p-4.5 rounded-2xl bg-surface/85 backdrop-blur-md border border-borderSubtle hover:border-brandAccent/50 transition-[background-color,border-color,color,box-shadow,transform,opacity] duration-300 flex items-center justify-between group shadow-md">
                 <div className="flex items-center gap-3.5 min-w-0">
                   <div className="p-2.5 rounded-xl bg-brandAccent/10 text-brandAccent border border-brandAccent/20 text-lg group-hover:scale-110 transition-transform">
                     <RiMailSendLine />
@@ -335,7 +335,7 @@ export default function Contact() {
               </div>
 
               {/* Phone / WhatsApp Card */}
-              <div className="p-4 sm:p-4.5 rounded-2xl bg-surface/85 backdrop-blur-md border border-borderSubtle hover:border-emerald-500/50 transition-all duration-300 flex items-center justify-between group shadow-md">
+              <div className="p-4 sm:p-4.5 rounded-2xl bg-surface/85 backdrop-blur-md border border-borderSubtle hover:border-emerald-500/50 transition-[background-color,border-color,color,box-shadow,transform,opacity] duration-300 flex items-center justify-between group shadow-md">
                 <div className="flex items-center gap-3.5 min-w-0">
                   <div className="p-2.5 rounded-xl bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 text-lg group-hover:scale-110 transition-transform">
                     <RiPhoneLine />
@@ -363,7 +363,7 @@ export default function Contact() {
               </div>
 
               {/* Location Card */}
-              <div className="p-4 sm:p-4.5 rounded-2xl bg-surface/85 backdrop-blur-md border border-borderSubtle hover:border-sky-400/50 transition-all duration-300 flex items-center justify-between group shadow-md">
+              <div className="p-4 sm:p-4.5 rounded-2xl bg-surface/85 backdrop-blur-md border border-borderSubtle hover:border-sky-400/50 transition-[background-color,border-color,color,box-shadow,transform,opacity] duration-300 flex items-center justify-between group shadow-md">
                 <div className="flex items-center gap-3.5 min-w-0">
                   <div className="p-2.5 rounded-xl bg-sky-500/10 text-sky-400 border border-sky-500/20 text-lg group-hover:scale-110 transition-transform">
                     <RiMapPin2Line />
@@ -383,7 +383,7 @@ export default function Contact() {
               </div>
 
               {/* Portfolio Domain */}
-              <div className="p-4 sm:p-4.5 rounded-2xl bg-surface/85 backdrop-blur-md border border-borderSubtle hover:border-purple-400/50 transition-all duration-300 flex items-center justify-between group shadow-md">
+              <div className="p-4 sm:p-4.5 rounded-2xl bg-surface/85 backdrop-blur-md border border-borderSubtle hover:border-purple-400/50 transition-[background-color,border-color,color,box-shadow,transform,opacity] duration-300 flex items-center justify-between group shadow-md">
                 <div className="flex items-center gap-3.5 min-w-0">
                   <div className="p-2.5 rounded-xl bg-purple-500/10 text-purple-400 border border-purple-500/20 text-lg group-hover:scale-110 transition-transform">
                     <RiGlobalLine />
@@ -473,7 +473,7 @@ export default function Contact() {
                                 setCurrentStep(step.number);
                               }
                             }}
-                            className={`flex items-center gap-2 px-3 py-1.5 rounded-2xl bg-surface transition-all duration-300 ${
+                            className={`flex items-center gap-2 px-3 py-1.5 rounded-2xl bg-surface transition-[background-color,border-color,color,box-shadow,transform,opacity] duration-300 ${
                               isActive
                                 ? "border-2 border-brandAccent shadow-lg shadow-brandAccent/20 scale-105"
                                 : isDone
@@ -482,7 +482,7 @@ export default function Contact() {
                             }`}
                           >
                             <div
-                              className={`w-6 h-6 rounded-xl flex items-center justify-center text-xs font-bold transition-all ${
+                              className={`w-6 h-6 rounded-xl flex items-center justify-center text-xs font-bold transition-[background-color,border-color,color,box-shadow,transform,opacity] ${
                                 isActive
                                   ? "bg-brandAccent text-white shadow-sm"
                                   : isDone
@@ -527,17 +527,19 @@ export default function Contact() {
                       >
                         {/* Project Name */}
                         <div>
-                          <label className="block text-xs font-bold text-primaryText uppercase tracking-wider mb-2">
+                          <label htmlFor="projectName" className="block text-xs font-bold text-primaryText uppercase tracking-wider mb-2">
                             Project Name / Title{" "}
                             <span className="text-brandAccent">*</span>
                           </label>
                           <input
                             type="text"
+                            id="projectName"
                             name="projectName"
+                            autoComplete="off"
                             value={formData.projectName}
                             onChange={handleChange}
                             placeholder="e.g. Modern SaaS Platform, E-Commerce App..."
-                            className="w-full px-4 py-3 rounded-2xl bg-mainBg border border-borderSubtle text-primaryText text-sm placeholder-mutedText/60 focus:outline-none focus:border-brandAccent focus:ring-2 focus:ring-brandAccent/20 transition-all"
+                            className="w-full px-4 py-3 rounded-2xl bg-mainBg border border-borderSubtle text-primaryText text-sm placeholder-mutedText/60 focus:outline-none focus:border-brandAccent focus:ring-2 focus:ring-brandAccent/20 transition-[background-color,border-color,color,box-shadow,transform,opacity]"
                             required
                           />
                         </div>
@@ -545,15 +547,16 @@ export default function Contact() {
                         {/* Project Type & Budget */}
                         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                           <div>
-                            <label className="block text-xs font-bold text-primaryText uppercase tracking-wider mb-2">
+                            <label htmlFor="projectType" className="block text-xs font-bold text-primaryText uppercase tracking-wider mb-2">
                               Project Category{" "}
                               <span className="text-brandAccent">*</span>
                             </label>
                             <select
+                              id="projectType"
                               name="projectType"
                               value={formData.projectType}
                               onChange={handleChange}
-                              className="w-full px-4 py-3 rounded-2xl bg-mainBg border border-borderSubtle text-primaryText text-sm focus:outline-none focus:border-brandAccent focus:ring-2 focus:ring-brandAccent/20 transition-all cursor-pointer"
+                              className="w-full px-4 py-3 rounded-2xl bg-mainBg border border-borderSubtle text-primaryText text-sm focus:outline-none focus:border-brandAccent focus:ring-2 focus:ring-brandAccent/20 transition-[background-color,border-color,color,box-shadow,transform,opacity] cursor-pointer"
                               required
                             >
                               <option value="" disabled>
@@ -568,16 +571,18 @@ export default function Contact() {
                           </div>
 
                           <div>
-                            <label className="block text-xs font-bold text-primaryText uppercase tracking-wider mb-2">
+                            <label htmlFor="budget" className="block text-xs font-bold text-primaryText uppercase tracking-wider mb-2">
                               Budget Range
                             </label>
                             <input
                               type="text"
+                              id="budget"
                               name="budget"
+                              autoComplete="off"
                               value={formData.budget}
                               onChange={handleChange}
                               placeholder="e.g. $1,000 - $3,000"
-                              className="w-full px-4 py-3 rounded-2xl bg-mainBg border border-borderSubtle text-primaryText text-sm placeholder-mutedText/60 focus:outline-none focus:border-brandAccent focus:ring-2 focus:ring-brandAccent/20 transition-all"
+                              className="w-full px-4 py-3 rounded-2xl bg-mainBg border border-borderSubtle text-primaryText text-sm placeholder-mutedText/60 focus:outline-none focus:border-brandAccent focus:ring-2 focus:ring-brandAccent/20 transition-[background-color,border-color,color,box-shadow,transform,opacity]"
                             />
                           </div>
                         </div>
@@ -595,49 +600,57 @@ export default function Contact() {
                         className="space-y-4 pt-1"
                       >
                         <div>
-                          <label className="block text-xs font-bold text-primaryText uppercase tracking-wider mb-2">
+                          <label htmlFor="fullName" className="block text-xs font-bold text-primaryText uppercase tracking-wider mb-2">
                             Your Full Name{" "}
                             <span className="text-brandAccent">*</span>
                           </label>
                           <input
                             type="text"
+                            id="fullName"
                             name="name"
+                            autoComplete="name"
                             value={formData.name}
                             onChange={handleChange}
                             placeholder="e.g. John Doe / Company Name"
-                            className="w-full px-4 py-3 rounded-2xl bg-mainBg border border-borderSubtle text-primaryText text-sm placeholder-mutedText/60 focus:outline-none focus:border-brandAccent focus:ring-2 focus:ring-brandAccent/20 transition-all"
+                            className="w-full px-4 py-3 rounded-2xl bg-mainBg border border-borderSubtle text-primaryText text-sm placeholder-mutedText/60 focus:outline-none focus:border-brandAccent focus:ring-2 focus:ring-brandAccent/20 transition-[background-color,border-color,color,box-shadow,transform,opacity]"
                             required
                           />
                         </div>
 
                         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                           <div>
-                            <label className="block text-xs font-bold text-primaryText uppercase tracking-wider mb-2">
+                            <label htmlFor="email" className="block text-xs font-bold text-primaryText uppercase tracking-wider mb-2">
                               Email Address{" "}
                               <span className="text-brandAccent">*</span>
                             </label>
                             <input
                               type="email"
+                              id="email"
                               name="email"
+                              autoComplete="email"
+                              spellCheck={false}
                               value={formData.email}
                               onChange={handleChange}
                               placeholder="john@example.com"
-                              className="w-full px-4 py-3 rounded-2xl bg-mainBg border border-borderSubtle text-primaryText text-sm placeholder-mutedText/60 focus:outline-none focus:border-brandAccent focus:ring-2 focus:ring-brandAccent/20 transition-all"
+                              className="w-full px-4 py-3 rounded-2xl bg-mainBg border border-borderSubtle text-primaryText text-sm placeholder-mutedText/60 focus:outline-none focus:border-brandAccent focus:ring-2 focus:ring-brandAccent/20 transition-[background-color,border-color,color,box-shadow,transform,opacity]"
                               required
                             />
                           </div>
 
                           <div>
-                            <label className="block text-xs font-bold text-primaryText uppercase tracking-wider mb-2">
+                            <label htmlFor="phone" className="block text-xs font-bold text-primaryText uppercase tracking-wider mb-2">
                               Phone / WhatsApp (Optional)
                             </label>
                             <input
                               type="tel"
+                              id="phone"
                               name="phone"
+                              autoComplete="tel"
+                              inputMode="tel"
                               value={formData.phone}
                               onChange={handleChange}
                               placeholder="e.g. +252 61..."
-                              className="w-full px-4 py-3 rounded-2xl bg-mainBg border border-borderSubtle text-primaryText text-sm placeholder-mutedText/60 focus:outline-none focus:border-brandAccent focus:ring-2 focus:ring-brandAccent/20 transition-all"
+                              className="w-full px-4 py-3 rounded-2xl bg-mainBg border border-borderSubtle text-primaryText text-sm placeholder-mutedText/60 focus:outline-none focus:border-brandAccent focus:ring-2 focus:ring-brandAccent/20 transition-[background-color,border-color,color,box-shadow,transform,opacity]"
                             />
                           </div>
                         </div>
@@ -655,31 +668,33 @@ export default function Contact() {
                         className="space-y-4 pt-1"
                       >
                         <div>
-                          <label className="block text-xs font-bold text-primaryText uppercase tracking-wider mb-2">
+                          <label htmlFor="deadline" className="block text-xs font-bold text-primaryText uppercase tracking-wider mb-2">
                             Target Deadline
                           </label>
                           <input
                             type="date"
+                            id="deadline"
                             name="deadline"
                             min={today}
                             value={formData.deadline}
                             onChange={handleChange}
-                            className="w-full px-4 py-3 rounded-2xl bg-mainBg border border-borderSubtle text-primaryText text-sm focus:outline-none focus:border-brandAccent focus:ring-2 focus:ring-brandAccent/20 transition-all cursor-pointer"
+                            className="w-full px-4 py-3 rounded-2xl bg-mainBg border border-borderSubtle text-primaryText text-sm focus:outline-none focus:border-brandAccent focus:ring-2 focus:ring-brandAccent/20 transition-[background-color,border-color,color,box-shadow,transform,opacity] cursor-pointer"
                           />
                         </div>
 
                         <div>
-                          <label className="block text-xs font-bold text-primaryText uppercase tracking-wider mb-2">
+                          <label htmlFor="message" className="block text-xs font-bold text-primaryText uppercase tracking-wider mb-2">
                             Project Details & Scope{" "}
                             <span className="text-brandAccent">*</span>
                           </label>
                           <textarea
+                            id="message"
                             name="message"
                             value={formData.message}
                             onChange={handleChange}
                             rows={3}
                             placeholder="Describe your project goals, key features, tech stack preferences, or specific timeline..."
-                            className="w-full px-4 py-3 rounded-2xl bg-mainBg border border-borderSubtle text-primaryText text-sm placeholder-mutedText/60 focus:outline-none focus:border-brandAccent focus:ring-2 focus:ring-brandAccent/20 transition-all resize-none"
+                            className="w-full px-4 py-3 rounded-2xl bg-mainBg border border-borderSubtle text-primaryText text-sm placeholder-mutedText/60 focus:outline-none focus:border-brandAccent focus:ring-2 focus:ring-brandAccent/20 transition-[background-color,border-color,color,box-shadow,transform,opacity] resize-none"
                             required
                           />
                         </div>
@@ -693,7 +708,7 @@ export default function Contact() {
                       <button
                         type="button"
                         onClick={handleBack}
-                        className="inline-flex items-center gap-2 px-5 py-2.5 rounded-2xl bg-mainBg border border-borderSubtle text-primaryText text-sm font-bold hover:border-brandAccent/40 hover:bg-surface transition-all"
+                        className="inline-flex items-center gap-2 px-5 py-2.5 rounded-2xl bg-mainBg border border-borderSubtle text-primaryText text-sm font-bold hover:border-brandAccent/40 hover:bg-surface transition-[background-color,border-color,color,box-shadow,transform,opacity]"
                       >
                         <RiArrowLeftLine /> Back
                       </button>
@@ -705,7 +720,7 @@ export default function Contact() {
                       <button
                         type="button"
                         onClick={handleNext}
-                        className="inline-flex items-center gap-2 px-6 py-2.5 rounded-2xl bg-gradient-to-r from-brandAccent to-secondaryAccent text-white font-bold text-sm hover:shadow-lg hover:shadow-brandAccent/20 hover:scale-105 transition-all shadow-md ml-auto"
+                        className="inline-flex items-center gap-2 px-6 py-2.5 rounded-2xl bg-gradient-to-r from-brandAccent to-secondaryAccent text-white font-bold text-sm hover:shadow-lg hover:shadow-brandAccent/20 hover:scale-105 transition-[background-color,border-color,color,box-shadow,transform,opacity] shadow-md ml-auto"
                       >
                         Next Step <RiArrowRightLine />
                       </button>
@@ -713,12 +728,12 @@ export default function Contact() {
                       <button
                         type="submit"
                         disabled={loading}
-                        className="inline-flex items-center gap-2 px-8 py-3 rounded-2xl bg-gradient-to-r from-brandAccent via-secondaryAccent to-sky-400 text-white font-extrabold text-sm hover:shadow-xl hover:shadow-brandAccent/30 hover:scale-105 transition-all shadow-md ml-auto disabled:opacity-50 disabled:cursor-not-allowed"
+                        className="inline-flex items-center gap-2 px-8 py-3 rounded-2xl bg-gradient-to-r from-brandAccent via-secondaryAccent to-sky-400 text-white font-extrabold text-sm hover:shadow-xl hover:shadow-brandAccent/30 hover:scale-105 transition-[background-color,border-color,color,box-shadow,transform,opacity] shadow-md ml-auto disabled:opacity-50 disabled:cursor-not-allowed"
                       >
                         {loading ? (
                           <>
                             <span className="loading loading-spinner loading-sm" />
-                            <span>Submitting...</span>
+                            <span>Submitting…</span>
                           </>
                         ) : (
                           <>
@@ -745,6 +760,8 @@ export default function Contact() {
                   initial={{ opacity: 0, scale: 0.95 }}
                   animate={{ opacity: 1, scale: 1 }}
                   className="text-center py-8 px-4 space-y-5"
+                   role="status"
+                   aria-live="polite"
                 >
                   <div className="w-16 h-16 rounded-3xl bg-emerald-500/10 text-emerald-400 border border-emerald-500/30 flex items-center justify-center text-3xl mx-auto shadow-lg shadow-emerald-500/10">
                     <RiCheckboxCircleFill />
@@ -782,7 +799,7 @@ export default function Contact() {
                   <button
                     type="button"
                     onClick={handleReset}
-                    className="inline-flex items-center gap-2 px-6 py-3 rounded-2xl bg-surface border border-borderSubtle text-primaryText font-bold text-sm hover:border-brandAccent hover:text-brandAccent transition-all shadow-md"
+                    className="inline-flex items-center gap-2 px-6 py-3 rounded-2xl bg-surface border border-borderSubtle text-primaryText font-bold text-sm hover:border-brandAccent hover:text-brandAccent transition-[background-color,border-color,color,box-shadow,transform,opacity] shadow-md"
                   >
                     <RiRestartLine /> Send Another Project Request
                   </button>
@@ -798,7 +815,7 @@ export default function Contact() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6, delay: 0.1 }}
-          className="mt-8 p-4 sm:p-5 rounded-3xl bg-surface/85 backdrop-blur-md border border-borderSubtle flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm text-mutedText shadow-xl hover:border-brandAccent/40 transition-all"
+          className="mt-8 p-4 sm:p-5 rounded-3xl bg-surface/85 backdrop-blur-md border border-borderSubtle flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm text-mutedText shadow-xl hover:border-brandAccent/40 transition-[background-color,border-color,color,box-shadow,transform,opacity]"
         >
           <div className="flex items-center gap-3.5">
             <span className="p-2.5 rounded-2xl bg-brandAccent/10 text-brandAccent border border-brandAccent/20 text-lg shadow-sm">

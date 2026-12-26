@@ -38,6 +38,10 @@ const TargetCursor = ({
 
   useEffect(() => {
     if (!cursorRef.current) return;
+    // Skip custom cursor on touch devices and when reduced motion is requested.
+    const finePointer = window.matchMedia("(hover: hover) and (pointer: fine)");
+    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+    if (!finePointer.matches || reducedMotion.matches) return;
 
     const originalCursor = document.body.style.cursor;
     if (hideDefaultCursor) {

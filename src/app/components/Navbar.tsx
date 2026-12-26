@@ -231,9 +231,9 @@ export default function Navbar() {
 
   return (
     <>
-      <nav className="fixed top-3 md:top-5 px-4 sm:px-5 w-full z-[99] transition-all duration-300">
+      <nav className="fixed top-3 md:top-5 px-4 sm:px-5 w-full z-[99] transition-[background-color,border-color,color,box-shadow,transform,opacity] duration-300">
         <div
-          className={`container wrapper p-2.5 sm:p-3 px-5 md:px-7 flex justify-between md:justify-center items-center rounded-lg transition-all duration-300 ${
+          className={`container wrapper p-2.5 sm:p-3 px-5 md:px-7 flex justify-between md:justify-center items-center rounded-lg transition-[background-color,border-color,color,box-shadow,transform,opacity] duration-300 ${
             isScrolled
               ? isDarkMode
                 ? "bg-white/85 backdrop-blur-lg shadow-lg border border-rose-300 text-slate-900"
@@ -364,7 +364,7 @@ export default function Navbar() {
                 <a
                   href={contactItem.href}
                   onClick={(e) => handleNavClick(e, contactItem)}
-                  className={`inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full font-bold text-xs lg:text-sm transition-all duration-300 shadow-md hover:scale-105 active:scale-95 ${
+                  className={`inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full font-bold text-xs lg:text-sm transition-[background-color,border-color,color,box-shadow,transform,opacity] duration-300 shadow-md hover:scale-105 active:scale-95 ${
                     isNavDark
                       ? isLinkActive(contactItem)
                         ? "bg-gradient-to-r from-blue-600 to-cyan-500 text-white border border-cyan-300 shadow-[0_0_18px_rgba(11,130,236,0.6)]"
@@ -386,7 +386,7 @@ export default function Navbar() {
                 title={
                   isDarkMode ? "Switch to Light Mode" : "Switch to Dark Mode"
                 }
-                className={`p-2 rounded-xl border transition-all duration-300 hover:scale-110 active:scale-95 cursor-pointer flex items-center justify-center ${
+                className={`p-2 rounded-xl border transition-[background-color,border-color,color,box-shadow,transform,opacity] duration-300 hover:scale-110 active:scale-95 cursor-pointer flex items-center justify-center ${
                   isDarkMode
                     ? isNavDark
                       ? "bg-[#1D2631]/90 border-[#2C394B] text-amber-400 hover:border-amber-400/60 hover:bg-amber-400/10 hover:shadow-[0_0_14px_rgba(251,191,36,0.35)] shadow-inner"
@@ -416,7 +416,7 @@ export default function Navbar() {
               title={
                 isDarkMode ? "Switch to Light Mode" : "Switch to Dark Mode"
               }
-              className={`p-1.5 sm:p-2 rounded-xl border transition-all duration-300 active:scale-95 flex items-center justify-center ${
+              className={`p-1.5 sm:p-2 rounded-xl border transition-[background-color,border-color,color,box-shadow,transform,opacity] duration-300 active:scale-95 flex items-center justify-center ${
                 isDarkMode
                   ? isNavDark
                     ? "bg-[#1D2631] border-[#2C394B] text-amber-400"
@@ -513,7 +513,7 @@ export default function Navbar() {
                     <a
                       href={item.href}
                       onClick={(e) => handleNavClick(e, item)}
-                      className={`block py-2 px-4 rounded-xl transition-all duration-200 ${
+                      className={`block py-2 px-4 rounded-xl transition-[background-color,border-color,color,box-shadow,transform,opacity] duration-200 ${
                         active
                           ? "bg-brandAccent/15 text-brandAccent border border-brandAccent/30"
                           : isDarkMode

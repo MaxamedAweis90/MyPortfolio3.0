@@ -94,7 +94,7 @@ export default function ChatWidget() {
             onClick={() => setOpen((v) => !v)}
             aria-label={open ? "Close chat" : "Open chat"}
             aria-expanded={open}
-            className="btn btn-circle btn-lg text-white shadow-2xl hover:scale-110 transition-all duration-300 border-0 bg-gradient-to-br from-brandAccent via-blue-600 to-indigo-600 ring-2 ring-brandAccent/40 rounded-full p-4 min-w-12 min-h-12 flex items-center justify-center shadow-brandAccent/30"
+            className="btn btn-circle btn-lg text-white shadow-2xl hover:scale-110 transition-[background-color,border-color,color,box-shadow,transform,opacity] duration-300 border-0 bg-gradient-to-br from-brandAccent via-blue-600 to-indigo-600 ring-2 ring-brandAccent/40 rounded-full p-4 min-w-12 min-h-12 flex items-center justify-center shadow-brandAccent/30"
           >
             {open ? <BsX size={22} /> : <BsChatDots size={22} />}
           </button>

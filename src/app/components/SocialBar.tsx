@@ -98,7 +98,7 @@ export default function SocialBar() {
   return (
     <aside
       aria-label="Social Links"
-      className="fixed left-0 top-1/2 -translate-y-1/2 z-50 hidden sm:flex flex-col gap-3 p-2 bg-surface/80 backdrop-blur-md border-y border-r border-borderSubtle rounded-r-2xl shadow-2xl transition-all duration-300"
+      className="fixed left-0 top-1/2 -translate-y-1/2 z-50 hidden sm:flex flex-col gap-3 p-2 bg-surface/80 backdrop-blur-md border-y border-r border-borderSubtle rounded-r-2xl shadow-2xl transition-[background-color,border-color,color,box-shadow,transform,opacity] duration-300"
     >
       {activeItems.map((social) => {
         const href = social.url.startsWith("http") ? social.url : `https://${social.url}`;
@@ -109,7 +109,7 @@ export default function SocialBar() {
             target="_blank"
             rel="noopener noreferrer"
             aria-label={social.name}
-            className="p-2.5 rounded-xl bg-mainBg border border-borderSubtle text-primaryText hover:bg-brandAccent hover:text-white hover:border-brandAccent transition-all duration-300 shadow-sm hover:scale-110 flex items-center justify-center group cursor-pointer"
+            className="p-2.5 rounded-xl bg-mainBg border border-borderSubtle text-primaryText hover:bg-brandAccent hover:text-white hover:border-brandAccent transition-[background-color,border-color,color,box-shadow,transform,opacity] duration-300 shadow-sm hover:scale-110 flex items-center justify-center group cursor-pointer"
           >
             {getPlatformIcon(social.iconKey, social.name)}
           </a>

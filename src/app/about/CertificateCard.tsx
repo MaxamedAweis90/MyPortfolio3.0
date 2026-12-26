@@ -52,7 +52,7 @@ export default function CertificateCard({ cert, index }: CertificateCardProps) {
   return (
     <motion.div
       ref={ref}
-      className="rounded-xl overflow-hidden shadow-md bg-surface border border-borderSubtle hover:border-brandAccent/50 hover:shadow-xl transition-all duration-300 text-primaryText"
+      className="rounded-xl overflow-hidden shadow-md bg-surface border border-borderSubtle hover:border-brandAccent/50 hover:shadow-xl transition-[background-color,border-color,color,box-shadow,transform,opacity] duration-300 text-primaryText"
       variants={fadeUpVariants}
       initial={isMobile ? "visible" : "hidden"}
       animate={showCardState ? "visible" : "hidden"}

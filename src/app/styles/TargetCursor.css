@@ -1,3 +1,9 @@
+@media (hover: none), (prefers-reduced-motion: reduce) {
+  .target-cursor-wrapper {
+    display: none !important;
+  }
+}
+
 .target-cursor-wrapper {
 	position: fixed;
 	top: 0;

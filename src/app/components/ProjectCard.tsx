@@ -54,7 +54,7 @@ export default function ProjectCard({ proj, index, isNew }: ProjectCardProps) {
       onClick={handleCardClick}
       onKeyDown={handleKeyDown}
       aria-label={`View project details for ${proj.title}`}
-      className="bg-surface/90 backdrop-blur-xl border border-borderSubtle hover:border-brandAccent/70 rounded-3xl p-6 shadow-2xl relative overflow-hidden group flex flex-col justify-between h-full transition-all duration-500 hover:-translate-y-2 hover:shadow-[0_20px_50px_rgba(11,130,236,0.18)] cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-brandAccent"
+      className="bg-surface/90 backdrop-blur-xl border border-borderSubtle hover:border-brandAccent/70 rounded-3xl p-6 shadow-2xl relative overflow-hidden group flex flex-col justify-between h-full transition-[background-color,border-color,color,box-shadow,transform,opacity] duration-500 hover:-translate-y-2 hover:shadow-[0_20px_50px_rgba(11,130,236,0.18)] cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-brandAccent"
     >
       {/* Ambient bottom-up glow on hover */}
       <div className="absolute bottom-0 left-0 right-0 h-44 bg-gradient-to-t from-brandAccent/20 via-cyan-500/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none" />
@@ -82,7 +82,7 @@ export default function ProjectCard({ proj, index, isNew }: ProjectCardProps) {
               <span className="text-[11px] font-extrabold px-3 py-1 rounded-full bg-mainBg border border-borderSubtle text-brandAccent shadow-sm">
                 {proj.category || "Web App"}
               </span>
-              <span className="p-1.5 rounded-full bg-mainBg border border-borderSubtle text-mutedText group-hover:text-primaryText group-hover:border-brandAccent/40 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all">
+              <span className="p-1.5 rounded-full bg-mainBg border border-borderSubtle text-mutedText group-hover:text-primaryText group-hover:border-brandAccent/40 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-[background-color,border-color,color,box-shadow,transform,opacity]">
                 <RiArrowRightUpLine className="text-sm" />
               </span>
             </div>
@@ -127,7 +127,7 @@ export default function ProjectCard({ proj, index, isNew }: ProjectCardProps) {
           {/* Overlay gradient mask */}
           <div className="absolute inset-0 bg-gradient-to-t from-mainBg/90 via-mainBg/30 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-between p-4">
             {detailHref && (
-              <span className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-brandAccent text-white font-extrabold text-xs shadow-lg hover:scale-105 active:scale-95 transition-all">
+              <span className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-brandAccent text-white font-extrabold text-xs shadow-lg hover:scale-105 active:scale-95 transition-[background-color,border-color,color,box-shadow,transform,opacity]">
                 <span>View Details</span>
                 <RiEyeLine className="text-sm" />
               </span>

@@ -151,7 +151,7 @@ export default function ClientProjectGrid({
             <button
               key={cat}
               onClick={() => setActiveCategory(cat)}
-              className={`px-4 sm:px-5 py-2 rounded-full text-xs sm:text-sm font-extrabold transition-all duration-300 ${
+              className={`px-4 sm:px-5 py-2 rounded-full text-xs sm:text-sm font-extrabold transition-[background-color,border-color,color,box-shadow,transform,opacity] duration-300 ${
                 activeCategory === cat
                   ? "bg-brandAccent text-white shadow-lg shadow-brandAccent/30 scale-105 border border-brandAccent/50"
                   : "bg-mainBg border border-borderSubtle text-primaryText hover:border-brandAccent hover:text-brandAccent"

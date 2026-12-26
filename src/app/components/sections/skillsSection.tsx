@@ -179,7 +179,7 @@ export default function SkillsSection() {
               return (
                 <div
                   key={`row1-${tech.name}-${idx}`}
-                  className="mx-2.5 sm:mx-3 flex items-center gap-3.5 px-5 py-3.5 rounded-2xl bg-surface/90 backdrop-blur-md border border-borderSubtle hover:border-brandAccent/60 hover:bg-surface transition-all duration-300 shadow-md hover:scale-105 group whitespace-nowrap"
+                  className="mx-2.5 sm:mx-3 flex items-center gap-3.5 px-5 py-3.5 rounded-2xl bg-surface/90 backdrop-blur-md border border-borderSubtle hover:border-brandAccent/60 hover:bg-surface transition-[background-color,border-color,color,box-shadow,transform,opacity] duration-300 shadow-md hover:scale-105 group whitespace-nowrap"
                 >
                   <Icon className={`text-2xl ${tech.color} group-hover:scale-110 transition-transform duration-300`} />
                   <div className="text-left">
@@ -202,7 +202,7 @@ export default function SkillsSection() {
               return (
                 <div
                   key={`row2-${tech.name}-${idx}`}
-                  className="mx-2.5 sm:mx-3 flex items-center gap-3.5 px-5 py-3.5 rounded-2xl bg-surface/90 backdrop-blur-md border border-borderSubtle hover:border-brandAccent/60 hover:bg-surface transition-all duration-300 shadow-md hover:scale-105 group whitespace-nowrap"
+                  className="mx-2.5 sm:mx-3 flex items-center gap-3.5 px-5 py-3.5 rounded-2xl bg-surface/90 backdrop-blur-md border border-borderSubtle hover:border-brandAccent/60 hover:bg-surface transition-[background-color,border-color,color,box-shadow,transform,opacity] duration-300 shadow-md hover:scale-105 group whitespace-nowrap"
                 >
                   <Icon className={`text-2xl ${tech.color} group-hover:scale-110 transition-transform duration-300`} />
                   <div className="text-left">
@@ -229,14 +229,14 @@ export default function SkillsSection() {
             
             {/* Box 1: Frontend & Mobile */}
             <div
-              className={`relative rounded-3xl transition-all duration-300 ${
+              className={`relative rounded-3xl transition-[background-color,border-color,color,box-shadow,transform,opacity] duration-300 ${
                 isBoxOpen("frontend") ? "z-40" : "z-10"
               }`}
             >
               {/* Trigger Base Card */}
               <div
                 onClick={() => handleBoxClick("frontend")}
-                className={`w-full p-5 sm:p-6 rounded-3xl bg-surface/90 backdrop-blur-md border flex items-center justify-between cursor-pointer transition-all duration-300 shadow-lg select-none group ${
+                className={`w-full p-5 sm:p-6 rounded-3xl bg-surface/90 backdrop-blur-md border flex items-center justify-between cursor-pointer transition-[background-color,border-color,color,box-shadow,transform,opacity] duration-300 shadow-lg select-none group ${
                   isBoxOpen("frontend")
                     ? "border-brandAccent shadow-brandAccent/10 bg-surface"
                     : "border-borderSubtle hover:border-brandAccent/50"
@@ -323,14 +323,14 @@ export default function SkillsSection() {
 
             {/* Box 2: Database & Backend */}
             <div
-              className={`relative rounded-3xl transition-all duration-300 ${
+              className={`relative rounded-3xl transition-[background-color,border-color,color,box-shadow,transform,opacity] duration-300 ${
                 isBoxOpen("backend") ? "z-40" : "z-10"
               }`}
             >
               {/* Trigger Base Card */}
               <div
                 onClick={() => handleBoxClick("backend")}
-                className={`w-full p-5 sm:p-6 rounded-3xl bg-surface/90 backdrop-blur-md border flex items-center justify-between cursor-pointer transition-all duration-300 shadow-lg select-none group ${
+                className={`w-full p-5 sm:p-6 rounded-3xl bg-surface/90 backdrop-blur-md border flex items-center justify-between cursor-pointer transition-[background-color,border-color,color,box-shadow,transform,opacity] duration-300 shadow-lg select-none group ${
                   isBoxOpen("backend")
                     ? "border-sky-400 shadow-sky-400/10 bg-surface"
                     : "border-borderSubtle hover:border-sky-400/50"
@@ -417,14 +417,14 @@ export default function SkillsSection() {
 
             {/* Box 3: AI-Driven Workflow */}
             <div
-              className={`relative rounded-3xl transition-all duration-300 ${
+              className={`relative rounded-3xl transition-[background-color,border-color,color,box-shadow,transform,opacity] duration-300 ${
                 isBoxOpen("ai") ? "z-40" : "z-10"
               }`}
             >
               {/* Trigger Base Card */}
               <div
                 onClick={() => handleBoxClick("ai")}
-                className={`w-full p-5 sm:p-6 rounded-3xl bg-surface/90 backdrop-blur-md border flex items-center justify-between cursor-pointer transition-all duration-300 shadow-lg select-none group ${
+                className={`w-full p-5 sm:p-6 rounded-3xl bg-surface/90 backdrop-blur-md border flex items-center justify-between cursor-pointer transition-[background-color,border-color,color,box-shadow,transform,opacity] duration-300 shadow-lg select-none group ${
                   isBoxOpen("ai")
                     ? "border-amber-400 shadow-amber-400/10 bg-surface"
                     : "border-borderSubtle hover:border-amber-400/50"
@@ -511,7 +511,7 @@ export default function SkillsSection() {
 
             {/* Box 4: Language Infinite Carousel (Fills the space & balances the right column) */}
             <div className="mt-auto pt-2">
-              <div className="bg-surface/90 backdrop-blur-md border border-borderSubtle hover:border-emerald-500/40 rounded-3xl p-5 sm:p-6 space-y-4 shadow-xl transition-all duration-300 relative overflow-hidden group">
+              <div className="bg-surface/90 backdrop-blur-md border border-borderSubtle hover:border-emerald-500/40 rounded-3xl p-5 sm:p-6 space-y-4 shadow-xl transition-[background-color,border-color,color,box-shadow,transform,opacity] duration-300 relative overflow-hidden group">
                 {/* Header */}
                 <div className="flex items-center justify-between border-b border-borderSubtle/60 pb-3">
                   <div className="flex items-center gap-3">
@@ -542,7 +542,7 @@ export default function SkillsSection() {
                     {infiniteLanguages.map((lang, idx) => (
                       <div
                         key={`lang-${lang.name}-${idx}`}
-                        className="mx-2 flex items-center gap-3 px-4 py-2.5 rounded-2xl bg-mainBg/90 border border-borderSubtle/80 hover:border-emerald-400/50 transition-all duration-300 shadow-sm hover:scale-105 group/item whitespace-nowrap"
+                        className="mx-2 flex items-center gap-3 px-4 py-2.5 rounded-2xl bg-mainBg/90 border border-borderSubtle/80 hover:border-emerald-400/50 transition-[background-color,border-color,color,box-shadow,transform,opacity] duration-300 shadow-sm hover:scale-105 group/item whitespace-nowrap"
                       >
                         <Image
                           src={lang.flag}
@@ -581,7 +581,7 @@ export default function SkillsSection() {
 
           {/* Right Column: Soft Skills & Engineering Mindset Box */}
           <div className="lg:col-span-5 h-full flex flex-col">
-            <div className="bg-surface/90 backdrop-blur-md border border-borderSubtle hover:border-brandAccent/50 rounded-3xl p-6 sm:p-8 space-y-6 shadow-xl transition-all duration-300 relative overflow-hidden group h-full flex flex-col justify-between">
+            <div className="bg-surface/90 backdrop-blur-md border border-borderSubtle hover:border-brandAccent/50 rounded-3xl p-6 sm:p-8 space-y-6 shadow-xl transition-[background-color,border-color,color,box-shadow,transform,opacity] duration-300 relative overflow-hidden group h-full flex flex-col justify-between">
               {/* Header */}
               <div className="flex items-center justify-between border-b border-borderSubtle/60 pb-5">
                 <div className="flex items-center gap-3">

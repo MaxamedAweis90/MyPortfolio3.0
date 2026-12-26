@@ -45,7 +45,7 @@ export default function ScrollToTop() {
 
   return (
     <div
-      className={`fixed bottom-20 right-5 z-40 transition-all duration-300 transform ${
+      className={`fixed bottom-20 right-5 z-40 transition-[background-color,border-color,color,box-shadow,transform,opacity] duration-300 transform ${
         isVisible
           ? "opacity-100 scale-100 pointer-events-auto"
           : "opacity-0 scale-75 pointer-events-none"
@@ -79,7 +79,7 @@ export default function ScrollToTop() {
             cx="26"
             cy="26"
             r={radius}
-            className="stroke-brandAccent transition-all duration-150"
+            className="stroke-brandAccent transition-[background-color,border-color,color,box-shadow,transform,opacity] duration-150"
             strokeWidth="3"
             strokeDasharray={circumference}
             strokeDashoffset={strokeDashoffset}
@@ -89,7 +89,7 @@ export default function ScrollToTop() {
         </svg>
 
         {/* Center Up Arrow Icon */}
-        <RiArrowUpLine className="text-xl text-primaryText group-hover:text-brandAccent group-hover:-translate-y-0.5 transition-all duration-200" />
+        <RiArrowUpLine className="text-xl text-primaryText group-hover:text-brandAccent group-hover:-translate-y-0.5 transition-[background-color,border-color,color,box-shadow,transform,opacity] duration-200" />
       </button>
     </div>
   );

@@ -163,7 +163,7 @@ export default function AboutSection() {
 
             {/* 3 Pillars / Feature Highlights */}
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-3.5 pt-2">
-              <div className="p-4 rounded-2xl bg-surface border border-borderSubtle space-y-1 shadow-sm hover:border-brandAccent/50 transition-all">
+              <div className="p-4 rounded-2xl bg-surface border border-borderSubtle space-y-1 shadow-sm hover:border-brandAccent/50 transition-[background-color,border-color,color,box-shadow,transform,opacity]">
                 <div className="flex items-center gap-2 text-brandAccent font-bold text-sm">
                   <RiCodeSSlashLine className="text-lg" />
                   <span>Web & Mobile</span>
@@ -173,7 +173,7 @@ export default function AboutSection() {
                 </p>
               </div>
 
-              <div className="p-4 rounded-2xl bg-surface border border-borderSubtle space-y-1 shadow-sm hover:border-sky-400/50 transition-all">
+              <div className="p-4 rounded-2xl bg-surface border border-borderSubtle space-y-1 shadow-sm hover:border-sky-400/50 transition-[background-color,border-color,color,box-shadow,transform,opacity]">
                 <div className="flex items-center gap-2 text-sky-400 font-bold text-sm">
                   <RiDatabase2Line className="text-lg" />
                   <span>PostgreSQL & Prisma</span>
@@ -183,7 +183,7 @@ export default function AboutSection() {
                 </p>
               </div>
 
-              <div className="p-4 rounded-2xl bg-surface border border-borderSubtle space-y-1 shadow-sm hover:border-amber-400/50 transition-all">
+              <div className="p-4 rounded-2xl bg-surface border border-borderSubtle space-y-1 shadow-sm hover:border-amber-400/50 transition-[background-color,border-color,color,box-shadow,transform,opacity]">
                 <div className="flex items-center gap-2 text-amber-400 font-bold text-sm">
                   <RiSparklingLine className="text-lg" />
                   <span>AI-Driven Workflow</span>
@@ -199,7 +199,7 @@ export default function AboutSection() {
               {/* Button 1: Let's Connect */}
               <button
                 onClick={() => scrollToSection("contact")}
-                className="inline-flex items-center gap-2 px-6 sm:px-7 py-3.5 rounded-full bg-gradient-to-r from-brandAccent to-secondaryAccent text-white font-extrabold text-sm hover:shadow-lg hover:shadow-brandAccent/25 hover:scale-105 transition-all duration-300 shadow-md border border-brandAccent/40 cursor-pointer"
+                className="inline-flex items-center gap-2 px-6 sm:px-7 py-3.5 rounded-full bg-gradient-to-r from-brandAccent to-secondaryAccent text-white font-extrabold text-sm hover:shadow-lg hover:shadow-brandAccent/25 hover:scale-105 transition-[background-color,border-color,color,box-shadow,transform,opacity] duration-300 shadow-md border border-brandAccent/40 cursor-pointer"
               >
                 <span>Let&apos;s Connect</span>
                 <RiSendPlaneLine className="text-base" />
@@ -208,7 +208,7 @@ export default function AboutSection() {
               {/* Button 2: Explore Skills */}
               <button
                 onClick={() => scrollToSection("skills")}
-                className="inline-flex items-center gap-2 px-6 sm:px-7 py-3.5 rounded-full bg-surface border border-borderSubtle text-primaryText font-extrabold text-sm hover:bg-borderSubtle hover:border-brandAccent transition-all duration-300 shadow-sm hover:scale-105 cursor-pointer"
+                className="inline-flex items-center gap-2 px-6 sm:px-7 py-3.5 rounded-full bg-surface border border-borderSubtle text-primaryText font-extrabold text-sm hover:bg-borderSubtle hover:border-brandAccent transition-[background-color,border-color,color,box-shadow,transform,opacity] duration-300 shadow-sm hover:scale-105 cursor-pointer"
               >
                 <span>Explore Skills & Tech</span>
               </button>
@@ -228,7 +228,7 @@ export default function AboutSection() {
                     setIsPinned((prev) => !prev);
                     setShowProjectsBreakdown((prev) => !prev);
                   }}
-                  className={`inline-flex items-center gap-2.5 px-6 sm:px-7 py-3.5 rounded-full bg-surface border font-extrabold text-sm transition-all duration-300 shadow-sm hover:scale-105 cursor-pointer select-none group ${
+                  className={`inline-flex items-center gap-2.5 px-6 sm:px-7 py-3.5 rounded-full bg-surface border font-extrabold text-sm transition-[background-color,border-color,color,box-shadow,transform,opacity] duration-300 shadow-sm hover:scale-105 cursor-pointer select-none group ${
                     isVisible
                       ? "border-brandAccent text-brandAccent shadow-brandAccent/15 bg-surface"
                       : "border-borderSubtle text-primaryText hover:border-brandAccent hover:text-brandAccent"
@@ -253,7 +253,7 @@ export default function AboutSection() {
                       <div className="grid grid-cols-2 gap-2 w-full">
                         
                         {/* Box 1: Real & Client Projects */}
-                        <div className="p-3 rounded-2xl bg-surface/98 backdrop-blur-2xl border border-emerald-500/50 shadow-[0_15px_35px_rgba(0,0,0,0.9)] text-left hover:border-emerald-400 transition-all">
+                        <div className="p-3 rounded-2xl bg-surface/98 backdrop-blur-2xl border border-emerald-500/50 shadow-[0_15px_35px_rgba(0,0,0,0.9)] text-left hover:border-emerald-400 transition-[background-color,border-color,color,box-shadow,transform,opacity]">
                           <div className="flex items-center gap-1.5 mb-1.5">
                             <span className="p-1 rounded-md bg-emerald-500/10 text-emerald-400 text-xs">
                               <RiRocketLine />
@@ -271,7 +271,7 @@ export default function AboutSection() {
                         </div>
 
                         {/* Box 2: Hobby & Lab Projects */}
-                        <div className="p-3 rounded-2xl bg-surface/98 backdrop-blur-2xl border border-cyan-400/50 shadow-[0_15px_35px_rgba(0,0,0,0.9)] text-left hover:border-cyan-300 transition-all">
+                        <div className="p-3 rounded-2xl bg-surface/98 backdrop-blur-2xl border border-cyan-400/50 shadow-[0_15px_35px_rgba(0,0,0,0.9)] text-left hover:border-cyan-300 transition-[background-color,border-color,color,box-shadow,transform,opacity]">
                           <div className="flex items-center gap-1.5 mb-1.5">
                             <span className="p-1 rounded-md bg-cyan-500/10 text-cyan-400 text-xs">
                               <RiLightbulbLine />
@@ -366,7 +366,7 @@ export default function AboutSection() {
                   fill
                   sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 420px"
                   priority
-                  className="object-cover object-top filter grayscale group-hover:grayscale-0 transition-all duration-700 ease-in-out group-hover:scale-105"
+                  className="object-cover object-top filter grayscale group-hover:grayscale-0 transition-[background-color,border-color,color,box-shadow,transform,opacity] duration-700 ease-in-out group-hover:scale-105"
                 />
               </div>
             </div>

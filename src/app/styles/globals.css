@@ -855,3 +855,40 @@ p {
 .animate-shimmer {
   animation: shimmer 2.2s infinite ease-in-out;
 }
+
+/* Native UI colors, touch feel, and reduced-motion support */
+:root,
+[data-theme="light"] {
+  color-scheme: light;
+}
+
+[data-theme="mytheme"],
+[data-theme="dark"] {
+  color-scheme: dark;
+}
+
+button,
+a,
+input,
+select,
+textarea {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .animate-marquee-left,
+  .animate-marquee-right,
+  .animate-shimmer {
+    animation: none !important;
+  }
+}

@@ -25,7 +25,7 @@ const outfit = Outfit({
 export const metadata: Metadata = {
   title: "Mohamed Aweys – Software Engineer & Full-Stack Developer",
   description: "Explore Mohamed Aweys’s software engineering portfolio, production web and mobile apps.",
-  metadataBase: new URL("https://engaweis.space"),
+  metadataBase: new URL("https://engaweis.dev"),
   icons: {
     icon: "/favicon.png",
     shortcut: "/favicon.png",
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Mohamed Aweys – Software Engineer & Full-Stack Developer",
     description: "Explore Mohamed Aweys’s software engineering portfolio, production web and mobile apps.",
-    url: "https://engaweis.space",
+    url: "https://engaweis.dev",
     siteName: "EngAweis",
     images: [
       {
@@ -64,9 +64,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
     >
       <head>
         {/* Anti-flicker inline theme initialization - defaults to light */}
-        <Script
-          id="theme-init"
-          strategy="beforeInteractive"
+        <script
           dangerouslySetInnerHTML={{
             __html: `
               (function() {
@@ -83,16 +81,6 @@ export default function RootLayout({ children }: { children: ReactNode }) {
               })();
             `,
           }}
-        />
-        {/* ✅ Remix Icons CDN */}
-        <link
-          href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css"
-          rel="stylesheet"
-        />
-        {/* ✅ Anime.js CDN Script - deferred to avoid render blocking */}
-        <Script
-          src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"
-          strategy="lazyOnload"
         />
         {/* ✅ Google Analytics Scripts - deferred to lazyOnload */}
         <Script

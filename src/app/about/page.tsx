@@ -356,9 +356,9 @@ type ToolCardProps = {
 };
 
 const ToolCard = ({ icon: Icon, text, percent, color = "text-purple-400" }: ToolCardProps) => (
-  <div className=" cursor-target flex flex-col items-center gap-2 transition-all duration-200 cursor-pointer select-none group w-full max-w-[100px] xs:max-w-[110px] sm:max-w-[120px] md:max-w-[140px] lg:max-w-[150px]">
-    <div className="group-hover:bg-surface w-full flex flex-col justify-center items-center gap-4 group-hover:border-brandAccent/60 bg-mainBg px-4 py-6 border border-borderSubtle rounded-3xl transition-all duration-500">
-      <div className="group-hover:scale-110 group-hover:grayscale-0 transition-all duration-500 sm:grayscale object-contain text-3xl sm:text-4xl md:text-5xl">
+  <div className=" cursor-target flex flex-col items-center gap-2 transition-[background-color,border-color,color,box-shadow,transform,opacity] duration-200 cursor-pointer select-none group w-full max-w-[100px] xs:max-w-[110px] sm:max-w-[120px] md:max-w-[140px] lg:max-w-[150px]">
+    <div className="group-hover:bg-surface w-full flex flex-col justify-center items-center gap-4 group-hover:border-brandAccent/60 bg-mainBg px-4 py-6 border border-borderSubtle rounded-3xl transition-[background-color,border-color,color,box-shadow,transform,opacity] duration-500">
+      <div className="group-hover:scale-110 group-hover:grayscale-0 transition-[background-color,border-color,color,box-shadow,transform,opacity] duration-500 sm:grayscale object-contain text-3xl sm:text-4xl md:text-5xl">
         <Icon className={color} />
       </div>
       <p className="group-hover:text-brandAccent font-bold text-mutedText text-sm sm:text-base transition-colors duration-500">

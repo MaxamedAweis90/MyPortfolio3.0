@@ -1,12 +1,11 @@
 import nextDynamic from "next/dynamic";
 import Hero from "@/components/sections/hero";
 import {
-  getPublicProjects,
-  getPublicExperiences,
+  getCachedPublicProjects,
+  getCachedPublicExperiences,
 } from "@/lib/portfolio-service";
 
-export const dynamic = "force-dynamic";
-export const revalidate = 0;
+export const revalidate = 60;
 
 // Lazy-load below-the-fold sections to minimize initial JavaScript bundle size
 const AboutSection = nextDynamic(
@@ -47,8 +46,8 @@ const Contact = nextDynamic(() => import("./components/sections/contact"), {
 
 const Page = async () => {
   const [liveProjects, liveExperiences] = await Promise.all([
-    getPublicProjects(),
-    getPublicExperiences(),
+    getCachedPublicProjects(),
+    getCachedPublicExperiences(),
   ]);
 
   return (

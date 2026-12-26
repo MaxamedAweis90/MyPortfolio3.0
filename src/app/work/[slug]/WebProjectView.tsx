@@ -157,7 +157,7 @@ export default function WebProjectView({ project }: WebProjectViewProps) {
                   href={liveUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-xl bg-brandAccent hover:bg-secondaryAccent text-white font-extrabold text-sm shadow-lg shadow-brandAccent/25 hover:scale-105 active:scale-95 transition-all group/launch"
+                  className="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-xl bg-brandAccent hover:bg-secondaryAccent text-white font-extrabold text-sm shadow-lg shadow-brandAccent/25 hover:scale-105 active:scale-95 transition-[background-color,border-color,color,box-shadow,transform,opacity] group/launch"
                 >
                   <span>Launch Live Application</span>
                   <ExternalLink className="w-4 h-4 group-hover/launch:translate-x-0.5 group-hover/launch:-translate-y-0.5 transition-transform" />
@@ -169,7 +169,7 @@ export default function WebProjectView({ project }: WebProjectViewProps) {
                   href={githubUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className={`inline-flex items-center gap-2 px-5 py-3.5 rounded-xl border text-xs sm:text-sm font-bold transition-all shadow-sm ${
+                  className={`inline-flex items-center gap-2 px-5 py-3.5 rounded-xl border text-xs sm:text-sm font-bold transition-[background-color,border-color,color,box-shadow,transform,opacity] shadow-sm ${
                     isDarkMode
                       ? "border-borderSubtle bg-surface hover:bg-mainBg text-primaryText"
                       : "border-slate-300 bg-white hover:bg-slate-50 text-slate-900 shadow-xs"
@@ -185,7 +185,7 @@ export default function WebProjectView({ project }: WebProjectViewProps) {
                   href={clientUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className={`inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border text-xs font-semibold transition-all shadow-xs ${
+                  className={`inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border text-xs font-semibold transition-[background-color,border-color,color,box-shadow,transform,opacity] shadow-xs ${
                     isDarkMode
                       ? "border-borderSubtle bg-surface/80 hover:bg-mainBg text-mutedText hover:text-primaryText"
                       : "border-slate-300 bg-white hover:bg-slate-50 text-slate-700 hover:text-slate-950 font-bold"
@@ -201,7 +201,7 @@ export default function WebProjectView({ project }: WebProjectViewProps) {
                   href={serverUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className={`inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border text-xs font-semibold transition-all shadow-xs ${
+                  className={`inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border text-xs font-semibold transition-[background-color,border-color,color,box-shadow,transform,opacity] shadow-xs ${
                     isDarkMode
                       ? "border-borderSubtle bg-surface/80 hover:bg-mainBg text-mutedText hover:text-primaryText"
                       : "border-slate-300 bg-white hover:bg-slate-50 text-slate-700 hover:text-slate-950 font-bold"
@@ -221,7 +221,7 @@ export default function WebProjectView({ project }: WebProjectViewProps) {
           {/* Right Column: Single Minimalist Thumbnail */}
           <div className="lg:col-span-5">
             <div
-              className={`relative aspect-[16/10] w-full rounded-2xl sm:rounded-3xl overflow-hidden border shadow-2xl transition-all duration-300 group ${
+              className={`relative aspect-[16/10] w-full rounded-2xl sm:rounded-3xl overflow-hidden border shadow-2xl transition-[background-color,border-color,color,box-shadow,transform,opacity] duration-300 group ${
                 isDarkMode
                   ? "border-borderSubtle bg-surface shadow-black/40 hover:border-brandAccent/50"
                   : "border-slate-200 bg-white shadow-xl hover:border-slate-300"

@@ -377,7 +377,7 @@ export default function RouteCommandPalette() {
             animate={{ opacity: 1, scale: 1, y: 0 }}
             exit={{ opacity: 0, scale: 0.95, y: -10 }}
             transition={{ duration: 0.18, ease: "easeOut" }}
-            className={`w-full max-w-xl relative z-10 rounded-2xl overflow-hidden shadow-2xl border transition-all duration-200 ${
+            className={`w-full max-w-xl relative z-10 rounded-2xl overflow-hidden shadow-2xl border transition-[background-color,border-color,color,box-shadow,transform,opacity] duration-200 ${
               isDarkMode
                 ? "bg-[#0D1117]/95 border-[#30363D] text-slate-100 shadow-[0_25px_60px_-15px_rgba(0,0,0,0.85)]"
                 : "bg-white/95 border-slate-200 text-slate-900 shadow-[0_20px_60px_-15px_rgba(15,23,42,0.18)]"
@@ -385,7 +385,7 @@ export default function RouteCommandPalette() {
           >
             {/* Header Search Input */}
             <div
-              className={`p-3.5 sm:p-4 flex items-center gap-3 transition-colors ${
+              className={`p-3.5 sm:p-4 flex items-center gap-3 transition-colors focus-within:ring-2 focus-within:ring-inset focus-within:ring-brandAccent/60 ${
                 isTyping ? "border-b" : ""
               } ${
                 isDarkMode
@@ -409,7 +409,8 @@ export default function RouteCommandPalette() {
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
                 onKeyDown={handleInputKeyDown}
-                placeholder="Type a route name (e.g. work, about, blog) ..."
+                placeholder="Type a route name (e.g. work, about, blog)…"
+                aria-label="Search routes"
                 autoComplete="off"
                 autoCorrect="off"
                 spellCheck="false"
@@ -494,7 +495,7 @@ export default function RouteCommandPalette() {
                         type="button"
                         onClick={() => handleNavigate(route.path)}
                         onMouseEnter={() => setSelectedIndex(index)}
-                        className={`w-full text-left p-3 rounded-xl flex items-center justify-between gap-3 transition-all duration-150 relative cursor-pointer ${
+                        className={`w-full text-left p-3 rounded-xl flex items-center justify-between gap-3 transition-[background-color,border-color,color,box-shadow,transform,opacity] duration-150 relative cursor-pointer ${
                           isSelected
                             ? isDarkMode
                               ? "bg-[#21262D] text-white shadow-sm"

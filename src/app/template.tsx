@@ -2,11 +2,12 @@
 
 import type { ReactNode } from "react";
 import React, { useEffect } from "react";
-import { motion } from "framer-motion";
+import { motion, useReducedMotion } from "framer-motion";
 import { usePathname } from "next/navigation";
 
 export default function Template({ children }: { children: ReactNode }) {
   const pathname = usePathname();
+  const reduceMotion = useReducedMotion();
 
   useEffect(() => {
     // Reset window scroll position to top (0,0) on every route change
@@ -15,9 +16,9 @@ export default function Template({ children }: { children: ReactNode }) {
 
   return (
     <motion.div
-      initial={{ opacity: 0, y: 20 }}
+      initial={reduceMotion ? false : { opacity: 0, y: 20 }}
       animate={{ opacity: 1, y: 0 }}
-      transition={{ duration: 0.4, ease: "easeOut" }}
+      transition={reduceMotion ? { duration: 0 } : { duration: 0.4, ease: "easeOut" }}
       className="w-full min-h-[80vh] flex-1 relative"
     >
       {children}

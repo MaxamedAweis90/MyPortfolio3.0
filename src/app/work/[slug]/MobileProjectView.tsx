@@ -326,7 +326,7 @@ export default function MobileProjectView({
                   href={playStoreUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2.5 px-6 py-3 rounded-full bg-[#00875A] hover:bg-[#00A16B] text-white font-semibold text-sm transition-all shadow-lg shadow-[#00875A]/25 hover:scale-[1.02] active:scale-95"
+                  className="inline-flex items-center gap-2.5 px-6 py-3 rounded-full bg-[#00875A] hover:bg-[#00A16B] text-white font-semibold text-sm transition-[background-color,border-color,color,box-shadow,transform,opacity] shadow-lg shadow-[#00875A]/25 hover:scale-[1.02] active:scale-95"
                 >
                   <FaGooglePlay className="text-base" />
                   <span>Install on Google Play</span>
@@ -338,7 +338,7 @@ export default function MobileProjectView({
                   href={appStoreUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2.5 px-5 py-3 rounded-full bg-surface hover:bg-mainBg text-primaryText font-semibold text-sm transition-all shadow-lg hover:scale-[1.02] active:scale-95 border border-borderSubtle"
+                  className="inline-flex items-center gap-2.5 px-5 py-3 rounded-full bg-surface hover:bg-mainBg text-primaryText font-semibold text-sm transition-[background-color,border-color,color,box-shadow,transform,opacity] shadow-lg hover:scale-[1.02] active:scale-95 border border-borderSubtle"
                 >
                   <FaApple className="text-lg" />
                   <span>Download on App Store</span>
@@ -348,7 +348,7 @@ export default function MobileProjectView({
               {apkUrl && (
                 <a
                   href={apkUrl}
-                  className={`inline-flex items-center gap-2 px-5 py-3 rounded-full font-semibold text-sm transition-all border shadow-sm ${
+                  className={`inline-flex items-center gap-2 px-5 py-3 rounded-full font-semibold text-sm transition-[background-color,border-color,color,box-shadow,transform,opacity] border shadow-sm ${
                     isDarkMode
                       ? "border-borderSubtle bg-surface hover:bg-mainBg text-primaryText hover:border-[#00E676]/40"
                       : "border-slate-300 bg-white hover:bg-slate-50 text-slate-900 hover:border-[#00875A]"
@@ -368,7 +368,7 @@ export default function MobileProjectView({
                   href={githubUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className={`inline-flex items-center gap-2 px-5 py-3 rounded-full text-xs sm:text-sm font-semibold transition-all border shadow-sm ${
+                  className={`inline-flex items-center gap-2 px-5 py-3 rounded-full text-xs sm:text-sm font-semibold transition-[background-color,border-color,color,box-shadow,transform,opacity] border shadow-sm ${
                     isDarkMode
                       ? "border-borderSubtle bg-surface hover:bg-mainBg text-mutedText hover:text-primaryText"
                       : "border-slate-300 bg-white hover:bg-slate-50 text-slate-700 hover:text-slate-900"
@@ -384,7 +384,7 @@ export default function MobileProjectView({
                   href={liveUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className={`inline-flex items-center gap-2 px-5 py-3 rounded-full text-xs sm:text-sm font-semibold transition-all border shadow-sm ${
+                  className={`inline-flex items-center gap-2 px-5 py-3 rounded-full text-xs sm:text-sm font-semibold transition-[background-color,border-color,color,box-shadow,transform,opacity] border shadow-sm ${
                     isDarkMode
                       ? "border-borderSubtle bg-surface hover:bg-mainBg text-mutedText hover:text-primaryText"
                       : "border-slate-300 bg-white hover:bg-slate-50 text-slate-700 hover:text-slate-900"
@@ -484,7 +484,7 @@ export default function MobileProjectView({
                     setLightboxIndex(idx);
                   }
                 }}
-                className={`group relative w-[210px] sm:w-[250px] md:w-[270px] aspect-[9/19] shrink-0 rounded-2xl overflow-hidden border shadow-xl transition-all duration-300 cursor-pointer snap-start hover:-translate-y-1 select-none ${
+                className={`group relative w-[210px] sm:w-[250px] md:w-[270px] aspect-[9/19] shrink-0 rounded-2xl overflow-hidden border shadow-xl transition-[background-color,border-color,color,box-shadow,transform,opacity] duration-300 cursor-pointer snap-start hover:-translate-y-1 select-none ${
                   isDarkMode
                     ? "border-borderSubtle bg-surface hover:border-[#00E676]/50"
                     : "border-slate-200 bg-white hover:border-[#00875A]/50 shadow-md"

@@ -1,5 +1,5 @@
 import React from "react";
-import { TOOL_ICONS } from "@/components/toolIcons";
+import { TOOL_ICONS, TOOL_ICONS_BY_LOWER_KEY } from "@/components/toolIcons";
 import { Code, Terminal, GripVertical } from "lucide-react";
 import type { IconType } from "react-icons";
 
@@ -73,11 +73,9 @@ export function getToolIcon(toolName: string): IconType | React.ComponentType<{ 
       .replace(/[^a-zA-Z0-9]/g, "")
       .toLowerCase();
 
-  const matchingKey = Object.keys(TOOL_ICONS).find(
-    (k) => k.toLowerCase() === sanitized
-  );
-  if (matchingKey && TOOL_ICONS[matchingKey]) {
-    return TOOL_ICONS[matchingKey];
+  const matchingIcon = TOOL_ICONS_BY_LOWER_KEY.get(sanitized.toLowerCase());
+  if (matchingIcon) {
+    return matchingIcon;
   }
 
   // 4. Check "Fa" or "Bi" prefix

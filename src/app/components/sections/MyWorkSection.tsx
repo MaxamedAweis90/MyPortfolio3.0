@@ -120,7 +120,7 @@ export default function MyWorkSection({ initialProjects }: MyWorkSectionProps = 
               <button
                 onClick={() => handlePageChange(currentPage - 1)}
                 disabled={currentPage === 1}
-                className={`inline-flex items-center gap-1 sm:gap-1.5 px-3.5 sm:px-4 py-2 rounded-xl text-xs sm:text-sm font-extrabold border transition-all duration-300 ${
+                className={`inline-flex items-center gap-1 sm:gap-1.5 px-3.5 sm:px-4 py-2 rounded-xl text-xs sm:text-sm font-extrabold border transition-[background-color,border-color,color,box-shadow,transform,opacity] duration-300 ${
                   currentPage === 1
                     ? "bg-surface/40 border-borderSubtle/30 text-mutedText/30 cursor-not-allowed opacity-40"
                     : "bg-surface border-borderSubtle text-primaryText hover:border-brandAccent hover:text-brandAccent hover:scale-105 shadow-sm cursor-pointer"
@@ -140,7 +140,7 @@ export default function MyWorkSection({ initialProjects }: MyWorkSectionProps = 
                       <button
                         key={pageNum}
                         onClick={() => handlePageChange(pageNum)}
-                        className={`w-8 sm:w-9 h-8 sm:h-9 flex items-center justify-center rounded-xl text-xs sm:text-sm font-extrabold transition-all duration-300 ${
+                        className={`w-8 sm:w-9 h-8 sm:h-9 flex items-center justify-center rounded-xl text-xs sm:text-sm font-extrabold transition-[background-color,border-color,color,box-shadow,transform,opacity] duration-300 ${
                           isActive
                             ? "bg-brandAccent text-white shadow-md shadow-brandAccent/30 scale-105"
                             : "bg-surface border border-borderSubtle text-mutedText hover:text-primaryText hover:border-brandAccent/50"
@@ -158,7 +158,7 @@ export default function MyWorkSection({ initialProjects }: MyWorkSectionProps = 
               <button
                 onClick={() => handlePageChange(currentPage + 1)}
                 disabled={currentPage === totalPages}
-                className={`inline-flex items-center gap-1 sm:gap-1.5 px-3.5 sm:px-4 py-2 rounded-xl text-xs sm:text-sm font-extrabold border transition-all duration-300 ${
+                className={`inline-flex items-center gap-1 sm:gap-1.5 px-3.5 sm:px-4 py-2 rounded-xl text-xs sm:text-sm font-extrabold border transition-[background-color,border-color,color,box-shadow,transform,opacity] duration-300 ${
                   currentPage === totalPages
                     ? "bg-surface/40 border-borderSubtle/30 text-mutedText/30 cursor-not-allowed opacity-40"
                     : "bg-surface border-borderSubtle text-primaryText hover:border-brandAccent hover:text-brandAccent hover:scale-105 shadow-sm cursor-pointer"
@@ -176,7 +176,7 @@ export default function MyWorkSection({ initialProjects }: MyWorkSectionProps = 
           {/* Direct Link to Dedicated Full Projects Gallery / Archive Page */}
           <Link
             href="/work"
-            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-surface border border-borderSubtle hover:border-brandAccent/60 text-primaryText text-xs sm:text-sm font-extrabold shadow-lg hover:shadow-brandAccent/10 hover:scale-105 transition-all duration-300 group"
+            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-surface border border-borderSubtle hover:border-brandAccent/60 text-primaryText text-xs sm:text-sm font-extrabold shadow-lg hover:shadow-brandAccent/10 hover:scale-105 transition-[background-color,border-color,color,box-shadow,transform,opacity] duration-300 group"
           >
             <span>View All Works & Case Studies</span>
             <RiArrowRightLine className="text-base text-brandAccent group-hover:translate-x-1 transition-transform duration-300" />

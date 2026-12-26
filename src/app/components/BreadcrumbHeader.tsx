@@ -115,9 +115,9 @@ export default function BreadcrumbHeader() {
   };
 
   return (
-    <nav className="fixed top-3 md:top-5 px-4 sm:px-6 w-full z-[99] transition-all duration-300 pointer-events-none">
+    <nav className="fixed top-3 md:top-5 px-4 sm:px-6 w-full z-[99] transition-[background-color,border-color,color,box-shadow,transform,opacity] duration-300 pointer-events-none">
       <div
-        className={`container max-w-6xl mx-auto p-2 sm:p-2.5 px-4 sm:px-6 flex justify-between items-center rounded-2xl md:rounded-full transition-all duration-300 backdrop-blur-xl shadow-2xl border pointer-events-auto ${
+        className={`container max-w-6xl mx-auto p-2 sm:p-2.5 px-4 sm:px-6 flex justify-between items-center rounded-2xl md:rounded-full transition-[background-color,border-color,color,box-shadow,transform,opacity] duration-300 backdrop-blur-xl shadow-2xl border pointer-events-auto ${
           isDarkMode
             ? "bg-[#11161D]/80 border-[#2C394B]/80 text-[#E2E8F0] shadow-[0_15px_40px_rgba(0,0,0,0.6)]"
             : "bg-white/80 border-slate-200/90 text-slate-900 shadow-xl"
@@ -129,7 +129,7 @@ export default function BreadcrumbHeader() {
           <button
             type="button"
             onClick={handleBack}
-            className={`flex items-center justify-center w-8 h-8 rounded-full border transition-all hover:scale-105 active:scale-95 shrink-0 cursor-pointer ${
+            className={`flex items-center justify-center w-8 h-8 rounded-full border transition-[background-color,border-color,color,box-shadow,transform,opacity] hover:scale-105 active:scale-95 shrink-0 cursor-pointer ${
               isDarkMode
                 ? "bg-white/[0.05] hover:bg-white/[0.1] border-white/10 text-[#E2E8F0]"
                 : "bg-slate-100 hover:bg-slate-200 border-slate-200 text-slate-800"
@@ -197,7 +197,7 @@ export default function BreadcrumbHeader() {
                   e.preventDefault();
                   document.getElementById("experience")?.scrollIntoView({ behavior: "smooth" });
                 }}
-                className={`px-2.5 py-1 rounded-full font-bold transition-all cursor-pointer ${
+                className={`px-2.5 py-1 rounded-full font-bold transition-[background-color,border-color,color,box-shadow,transform,opacity] cursor-pointer ${
                   isDarkMode
                     ? "text-mutedText hover:text-brandAccent hover:bg-white/5"
                     : "text-slate-600 hover:text-brandAccent hover:bg-slate-100"
@@ -211,7 +211,7 @@ export default function BreadcrumbHeader() {
                   e.preventDefault();
                   document.getElementById("education")?.scrollIntoView({ behavior: "smooth" });
                 }}
-                className={`px-2.5 py-1 rounded-full font-bold transition-all cursor-pointer ${
+                className={`px-2.5 py-1 rounded-full font-bold transition-[background-color,border-color,color,box-shadow,transform,opacity] cursor-pointer ${
                   isDarkMode
                     ? "text-mutedText hover:text-emerald-400 hover:bg-white/5"
                     : "text-slate-600 hover:text-emerald-600 hover:bg-slate-100"
@@ -225,7 +225,7 @@ export default function BreadcrumbHeader() {
                   e.preventDefault();
                   document.getElementById("certificates")?.scrollIntoView({ behavior: "smooth" });
                 }}
-                className={`px-2.5 py-1 rounded-full font-bold transition-all cursor-pointer ${
+                className={`px-2.5 py-1 rounded-full font-bold transition-[background-color,border-color,color,box-shadow,transform,opacity] cursor-pointer ${
                   isDarkMode
                     ? "text-mutedText hover:text-purple-400 hover:bg-white/5"
                     : "text-slate-600 hover:text-purple-600 hover:bg-slate-100"
@@ -243,7 +243,7 @@ export default function BreadcrumbHeader() {
           <button
             type="button"
             onClick={toggleTheme}
-            className={`relative flex items-center justify-center w-8 h-8 rounded-full border transition-all cursor-pointer ${
+            className={`relative flex items-center justify-center w-8 h-8 rounded-full border transition-[background-color,border-color,color,box-shadow,transform,opacity] cursor-pointer ${
               isDarkMode
                 ? "bg-white/[0.05] hover:bg-white/[0.1] border-white/10 text-amber-400 hover:text-amber-300"
                 : "bg-slate-100 hover:bg-slate-200 border-slate-200 text-brandAccent"
